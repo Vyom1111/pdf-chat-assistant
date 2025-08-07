@@ -1,0 +1,14 @@
+typer
+phidata
+python-dotenv
+pgvector
+duckduckgo-search
+fastapi
+uvicorn
+groq
+openai
+sqlalchemy
+psycopg[binary]
+pypdf
+sentence-transformers
+numpy<2
